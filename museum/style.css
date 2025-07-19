@@ -163,6 +163,16 @@ body{
   background-position: center;
   z-index: 1;  
 }
+.slider-pagination{
+  position: absolute;
+  top: 690px;
+  right: 240px;
+  width: 600px;
+  height: 120px;
+  flex-shrink: 0;
+  background: #030303;
+  z-index: 3; 
+}
 
 
 
