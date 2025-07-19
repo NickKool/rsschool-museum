@@ -22,14 +22,14 @@ body{
   align-items: center;
 }
 .block-logo{
-    padding: 59px 0 58px 240px;
+  padding: 59px 0 58px 240px; 
 }
 .logo{
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
   flex-shrink: 0; 
- max-width: 199px;
+  max-width: 199px;
   height: 33px;
   text-decoration:none;
   background-color: #030303;
@@ -43,7 +43,7 @@ body{
   width: 125px;
   margin: 2px 0 0 0;
   color: #FFF;
-  font-family: Forum;
+  font-family: Forum,serif;
   font-size: 28px;
   font-style: normal;
   font-weight: 400;
@@ -57,6 +57,38 @@ body{
 }
 .logo:hover .logo-title{
   color:#9d8665;
+}
+.block-menu{
+  padding: 62px 240px 62px 0;
+}
+.menu{
+  display: flex;
+  width: 775px;
+  height: 26px;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 55px;
+  flex-shrink: 0;
+  transition: 0.3s;
+  background-color: #030303;
+}
+.menu-list a{
+  flex-shrink: 0;
+  color: #FFF;
+  font-family: Roboto,sans-serif;
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 200;
+  line-height: normal;
+  letter-spacing: 2px;
+  text-decoration:none;
+  list-style: none
+}
+.menu-list a:hover{
+  color:#9d8665
+}
+.menu-list a:active{
+  color:#7E6C51;
 }
 
 
