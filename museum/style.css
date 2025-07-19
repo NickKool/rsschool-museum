@@ -17,17 +17,19 @@ body{
   background-color: white;
 }
 .header-container {
-  padding: 59px 240px 58px;
   display: flex;
   justify-content: space-between;
   align-items: center;
+}
+.block-logo{
+    padding: 59px 0 58px 240px;
 }
 .logo{
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
   flex-shrink: 0; 
-  max-width: 199px;
+ max-width: 199px;
   height: 33px;
   text-decoration:none;
   background-color: #030303;
@@ -56,6 +58,7 @@ body{
 .logo:hover .logo-title{
   color:#9d8665;
 }
+
 
 
 
