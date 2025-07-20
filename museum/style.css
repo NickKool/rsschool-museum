@@ -1031,12 +1031,65 @@ padding-top: 50px;
 }
 .main-footer-information{
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-start;
   align-items: flex-start;
 }
 .block-logo-footer{
-  padding: 75px 240px 0 0;
+  display: flex;
+  justify-content: center;
+  padding: 75px 145px 0 0;
 }
+.footer-column{
+  display: flex;
+  width: 363px;
+  justify-content: center;
+  align-items: flex-start;
+  margin: 0;
+  padding-top: 55px;
+  gap: 150px;
+}
+.footer-column p{
+  color: #FFF;
+  font-family: Roboto,sans-serif;
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 200;
+  line-height: normal;
+  letter-spacing: 2px;
+  gap:25px; 
+}
+.first-column, .second-column{
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  flex-shrink: 0; 
+}
+.icon{
+display: flex;
+margin-top: 162px;
+margin-left: auto;
+width: 340px;
+height: 48px;
+justify-content: flex-end;
+align-items: center;
+gap: 25px;
+flex-shrink: 0;
+}
+.icon-circle{
+  width: 48px;
+  height: 48px;
+  border: 1px solid #666666;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.icon-circle img {
+  width: 24px; 
+  height: 24px;
+}
+
+
 
 
 
