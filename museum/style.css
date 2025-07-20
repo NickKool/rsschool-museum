@@ -737,6 +737,122 @@ line-height: normal;
   letter-spacing: 5px;
   text-transform: uppercase;    
 }
+.main-tickets{
+   display: flex;
+   flex-shrink: 0;
+   margin-top: 75px;
+}
+.BUY-TICKETS-information img{
+  margin: 0;
+  padding: 0;
+  width: 720px;
+  height: 550px;
+  flex-shrink: 0;
+}
+.Ticket-Type{
+  margin-top: 0;
+  padding-left: 60px;
+  width: 270px;
+  height: 211px;
+  flex-shrink: 0; 
+}
+.Ticket-Type h4{
+  margin: 0;
+  color: #000;
+  font-family: Roboto,sans-serif;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.choice{
+padding-top: 50px;
+}
+.Ticket-Type label{ 
+  width: 230px;
+  height: 26px;
+  flex-shrink: 0;
+  color: #000;
+  font-family: Roboto;
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: normal;
+}
+.container-ticket {
+  display: block;
+  position: relative;
+  padding-left: 35px;
+  margin-bottom: 25px;
+  cursor: pointer;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+.container input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+}
+.checkmark {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 17px;
+  width: 17px;
+  background-color: #FFFFFF;
+  border: 3px solid #000000;
+  border-radius: 50%;
+}
+.container input:checked ~ .checkmark {
+  background-color:#FFFFFF;
+}
+.checkmark:after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+.container input:checked ~ .checkmark:after {
+  display: block;
+}
+.container .checkmark:after {
+ 	top: 5px;
+	left: 5px;
+	width: 7px;
+	height: 7px;
+	border-radius: 50%;
+	background: #000000;
+}
+.Amount{
+  margin-top: 0;
+  padding-left: 240px;
+  width: 150px;
+  height: 341px;
+  flex-shrink: 0;
+}
+.Amount h4{
+  width: 100px;
+  margin: 0;
+  padding-left: 50px;
+  color: #000;
+  font-family: Roboto,sans-serif;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.Amount p{
+  margin: 0;
+  padding-top: 25px;
+  width: 150px;
+  color: #000;
+  font-family: Roboto;
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: normal;  
+}
 
 
 
