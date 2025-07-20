@@ -942,11 +942,82 @@ padding-top: 50px;
   background-size: cover; 
   background-attachment: fixed;
 }
-
-
-
-
-
+.block-Contacts{
+  width: 100%;
+  background-color: #FFF;
+}
+.Contacts-information{
+  max-width: 1920px;
+  height: auto;
+  padding: 75px 240px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+.Contacts-title{
+  margin: 0;
+  padding: 0;
+  color: #9D8665;
+  font-family: Forum, serif;
+  font-size: 80px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 90px; 
+  letter-spacing: 5px;
+  text-transform: uppercase;    
+}
+.main-main-Contacts{
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.main-Contacts{
+   display: flex;
+   flex-direction: column;
+   flex-shrink: 0;
+   margin-top: 75px;
+}
+.main-Contacts h4{
+  margin: 0;
+  padding: 0;
+  width: 227px;
+  color: #000;
+  font-family: Roboto,sans-serif;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.first{
+  margin: 0;
+  padding: 50px 0 0 0;
+  color: #000;
+  font-family: Roboto;
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: normal;
+}
+.rest{
+  margin: 0;
+  padding: 25px 0 0 0;
+  color: #000;
+  font-family: Roboto;
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: normal;  
+}
+.map{
+  margin: 0;
+  padding: 75px 0 0 0;
+  width: 960px;
+  height: 620px;
+}
+.map img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
 
 
 
