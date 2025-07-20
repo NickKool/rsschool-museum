@@ -215,6 +215,7 @@ body{
   width: 180px;
   height: 16px;
   flex-shrink: 0;
+  list-style: none;
 }
 .dots1{
   width: 16px;
@@ -581,15 +582,77 @@ line-height: normal;
   height: 8px; 
   position: relative  
 }
-
-
-
-
 .slider-video{
   display: flex;
   justify-content: space-between;
-
+  align-items: center;
+  margin: 0 auto;
+  padding: 40px 0 0 0;
+  max-width: 1440px;
+  width: 100%;
+  box-sizing: border-box;
 }
+.main-carousel-video{
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  margin: 40px 0 0 0;
+}
+.Carousel-video{
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  gap: 20px;
+  padding: 0;
+  width: 200px;
+  height: 12px;
+  flex-shrink: 0; 
+  list-style: none;
+}
+.arrow-video1{
+  filter: brightness(0) saturate(100%) invert(67%) sepia(1%) saturate(0%) hue-rotate(351deg) brightness(92%) contrast(91%);
+  transition: filter 0.3s;
+}
+.dots-video1{
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color:#333333;
+  transition: 0.3s;
+}
+.dots-video2{
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color:#999999;
+  transition: 0.3s;
+}
+.dots-video3{
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color:#999999;
+  transition: 0.3s;
+}
+.dots-video4{
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color:#999999;
+  transition: 0.3s;
+}
+.dots-video5{
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color:#999999;
+  transition: 0.3s;
+}
+.arrow-video2{
+  filter: brightness(0) saturate(100%) invert(67%) sepia(1%) saturate(0%) hue-rotate(351deg) brightness(92%) contrast(91%);
+  transition: filter 0.3s;
+}
+
 
 
 
