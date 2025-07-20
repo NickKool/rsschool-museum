@@ -1018,7 +1018,25 @@ padding-top: 50px;
   height: auto;
   display: block;
 }
-
+.footer-menu{
+  width: 100%;
+  background-color: #030303;
+}
+.footer-information{
+  max-width: 1440px;
+  height: 392px;
+  flex-shrink: 0; 
+  margin:0 auto;
+  box-sizing: border-box;
+}
+.main-footer-information{
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.block-logo-footer{
+  padding: 75px 240px 0 0;
+}
 
 
 
