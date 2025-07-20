@@ -603,6 +603,7 @@ line-height: normal;
   justify-content: center; 
   align-items: center;
   gap: 20px;
+  margin:0 0 75px 0 ;
   padding: 0;
   width: 200px;
   height: 12px;
@@ -651,6 +652,12 @@ line-height: normal;
 .arrow-video2{
   filter: brightness(0) saturate(100%) invert(67%) sepia(1%) saturate(0%) hue-rotate(351deg) brightness(92%) contrast(91%);
   transition: filter 0.3s;
+}
+.dots-video1:hover, .dots-video2:hover, .dots-video3:hover, .dots-video4:hover, .dots-video5:hover{
+  background-color: #710707;
+}
+.arrow-video1:hover, .arrow-video2:hover{
+  filter: brightness(0) saturate(100%) invert(13%) sepia(44%) saturate(3783%) hue-rotate(351deg) brightness(99%) contrast(119%);
 }
 
 
