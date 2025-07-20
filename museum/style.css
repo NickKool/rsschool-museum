@@ -513,7 +513,33 @@ line-height: normal;
   line-height: 38.5px;
 }
 .video-block{
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto; 
+}
+.video-block video {      
+  max-width: 1440px; 
+  width: 100%; 
+  height: 650px;     
+  object-fit: cover; 
+  display: block;    
+}
+.controls{
   width: 1440px;
-  height: 650px;
+  width:100%;
+  height: 85px;
   flex-shrink: 0;
+  background: #000;
+}
+
+
+
+.slider-video{
+  display: flex;
+  justify-content: space-between;
+
 }
