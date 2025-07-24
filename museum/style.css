@@ -1043,10 +1043,8 @@ padding-top: 50px;
 .block-logo-footer{
   display: flex;
   justify-content: center;
-  padding: 75px 145px 0 0;
+  margin: 75px 145px 0 0;
 }
-
-
 .footer-block-menu{
   display: flex;
   justify-content: center;
@@ -1068,14 +1066,6 @@ padding-top: 50px;
   flex-shrink: 0; 
   gap:25px; 
 }
-
-
-
-
-
-
-
-
 .icon{
 display: flex;
 margin-top: 162px;
@@ -1095,10 +1085,19 @@ flex-shrink: 0;
   display: flex;
   justify-content: center;
   align-items: center;
+  transition: 0.3s
+}
+.icon-circle a{
+  text-decoration:none; 
 }
 .icon-circle img {
   width: 24px; 
   height: 24px;
+  transition: filter 0.3s
+}
+.icon-circle:hover{
+  filter: brightness(0) saturate(100%) invert(61%) sepia(11%) saturate(930%) hue-rotate(356deg) brightness(85%) contrast(96%);
+  border: 1px solid #9D8665
 }
 .fotter-dividing-line{
   position: absolute;
@@ -1115,6 +1114,10 @@ flex-shrink: 0;
   justify-content: center;     
   gap: 500px;                  
   margin-top: -90px;
+
+}
+.under-line p{
+  white-space: nowrap;
   color: #FFF;
   font-family: Roboto,sans-serif;
   font-size: 22px;
@@ -1123,10 +1126,18 @@ flex-shrink: 0;
   line-height: 22px; 
   letter-spacing: 2px;
 }
-.under-line p{
+.under-line a{
+  margin: 0;
+  padding: 0;
   white-space: nowrap;
+  color: #FFF;
+  font-family: Roboto,sans-serif;
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 200;
+  line-height: 22px; 
+  letter-spacing: 2px;
 }
-
 
 
 
