@@ -916,6 +916,7 @@ padding-top: 50px;
   width: 175px;
   height: 50px;
   flex-shrink: 0;
+  transition: 0.3s;
 }
 .button-buy-ticket{
   display: flex;
@@ -934,6 +935,10 @@ padding-top: 50px;
   line-height: normal;
   letter-spacing: 2px;
   white-space: nowrap;
+}
+.button-buy-ticket:hover{
+  background-color:#9D8665;
+  color:#000000
 }
 .big-fon{
   width: 100%;
