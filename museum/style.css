@@ -1045,31 +1045,37 @@ padding-top: 50px;
   justify-content: center;
   padding: 75px 145px 0 0;
 }
-.footer-column{
+
+
+.footer-block-menu{
   display: flex;
-  width: 363px;
   justify-content: center;
   align-items: flex-start;
-  margin: 0;
-  padding-top: 55px;
-  gap: 150px;
+  flex-direction: column;
+  margin-top: 55px;
+  margin-left: 580 px;
+  
 }
-.footer-column p{
-  color: #FFF;
-  font-family: Roboto,sans-serif;
-  font-size: 22px;
-  font-style: normal;
-  font-weight: 200;
-  line-height: normal;
-  letter-spacing: 2px;
-  gap:25px; 
+.main-footer{
+  display: flex;
+  gap: 150px; 
 }
+
 .first-column, .second-column{
   display: flex;
   align-items: flex-start;
   flex-direction: column;
   flex-shrink: 0; 
+  gap:25px; 
 }
+
+
+
+
+
+
+
+
 .icon{
 display: flex;
 margin-top: 162px;
