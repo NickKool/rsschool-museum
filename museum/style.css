@@ -307,8 +307,7 @@ body{
   background-color: #FFF;
   width: 100%;
 }
-.Virtyal-tour-information{
-  
+.Virtyal-tour-information{ 
   width: 100%;
   padding: 75px 240px;
   margin: 0 auto;
@@ -359,7 +358,7 @@ body{
 }
 .cards-title{
   position: relative;
-  margin:25px 188px 0 0;
+  margin:25px 0 0 0;
   width: 100%;
   color: #000;
   font-family: Forum,serif;
@@ -1327,7 +1326,60 @@ font-size: 50px;
 .arrows{
    margin-left: 45px;
 }
-
+.Virtyal-tour-information{ 
+  padding: 60px 20px;
+}
+.virtual-title{
+  font-size: 50px;
+  line-height: 75px; 
+}
+.cards{
+  margin: 60px 0 0 108px;
+  gap:108px;
+}
+.cards a{
+  display: block;
+  position: relative;
+  width: 330px;
+  height: 345px;
+}
+.cards img{
+  width: 330px;
+  height: 215px;
+}
+.cards-title{
+  font-size: 28px;
+  letter-spacing: 3px;
+}
+.cards-text{
+  font-size: 20px;
+}
+.cards-text1{
+  font-size: 16px;
+}
+.explore{
+height: 1149px;
+}
+.explore-container{
+  flex-wrap: wrap;
+}
+.Picture-explore{
+  max-width: 1024px;
+  width: 100%;
+  padding: 60px 20px;
+}
+.explore-title{
+  width: 100%;
+  font-size: 50px;
+  line-height: 75px;
+}
+.Picture-explore p{
+  width: 100%;
+  font-size: 20px;
+}
+.word-p{
+  margin-top: 0;
+}
 
 
 
