@@ -867,6 +867,7 @@ padding-top: 50px;
   font-size: 20px;   
 }
 .sign{
+  all: unset;
   color: #000;
   text-align: center;
   font-family: Roboto,sans-serif;
@@ -874,8 +875,11 @@ padding-top: 50px;
   font-style: normal;
   font-weight: 400;
   line-height: normal;
+  cursor: pointer;
 }
-.number{
+.number {
+  all: unset;        
+  width: 3em;
   color: #000;
   text-align: center;
   font-family: Roboto,sans-serif;
@@ -883,6 +887,10 @@ padding-top: 50px;
   font-style: normal;
   font-weight: 300;
   line-height: normal;
+
+    display: inline-block;
+  box-sizing: border-box;
+  height: 1.4em; /* или auto */
 }
 .old{
   margin: 0;
@@ -1026,13 +1034,14 @@ padding-top: 50px;
 .footer-menu{
   position: relative;
   width: 100%;
+  height: 392px;
   background-color: #030303;
 }
 .footer-information{
   max-width: 1440px;
-  height: 392px;
   flex-shrink: 0; 
   margin:0 auto;
+  padding: 0;
   box-sizing: border-box;
 }
 .main-footer-information{
@@ -1100,23 +1109,24 @@ flex-shrink: 0;
   border: 1px solid #9D8665
 }
 .fotter-dividing-line{
-  position: absolute;
-  top: 265px; 
+  display: flex;
+  margin-top: 50px; 
   left: 0;
   width: 100%;             
   height: 3px;             
   background-color: #666666
 }
 .under-line{
-  max-width: 1440px; 
-  margin: 10px auto 0;  
   display: flex;               
-  justify-content: center;     
-  gap: 500px;                  
-  margin-top: -90px;
-
+  justify-content: center;  
+  align-items: flex-start;   
+  gap: 488px; 
+  max-width: 1440px; 
+  margin: 50px auto 0;  
 }
 .under-line p{
+  margin: 0;
+  padding: 0;
   white-space: nowrap;
   color: #FFF;
   font-family: Roboto,sans-serif;
@@ -1137,6 +1147,10 @@ flex-shrink: 0;
   font-weight: 200;
   line-height: 22px; 
   letter-spacing: 2px;
+  text-decoration:none; 
+}
+.under-line a:hover{
+  color:#9D8665;
 }
 
 
