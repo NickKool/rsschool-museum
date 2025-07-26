@@ -1394,6 +1394,58 @@ height: 1149px;
    right: 0;
    margin-bottom: 60px;
 }
+.Video-journey{
+  max-width: 1024px;
+  padding: 60px 0 40px 20px ;
+}
+.Video-journey-title{
+  font-size: 50px;
+  line-height: 75px;
+}
+.Video-journey-text{
+  display: none;
+}
+.video-block{
+  max-width: 984px;
+}
+.video-block video{
+  max-width: 984px;  
+  height: 444px;   
+}
+.controls{
+  padding:0 40px;
+  margin: 0 auto;
+  max-width:984px;
+  height: 60px;
+  gap: 30px;
+}
+.controls img{
+  width: 26px;
+  height: 26px;
+}
+.progress-line{
+  max-width: 564px; 
+  height: 5px; 
+}
+.line{
+  height: 5px;
+}
+.line-circle{
+  width: 13px;
+  height: 13px;
+}
+.volume-line{
+  max-width: 143px; 
+  height: 13px; 
+}
+.slider-video{
+  max-width: 984px;
+}
+.slider-video iframe{
+  width: 300px;
+  height: 170px;
+}
+
 
 
 }
