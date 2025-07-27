@@ -1998,12 +1998,67 @@ height: 908px;
 .cards-text{
   font-size: 16px;
 }
-
-
-
-
-
-
+.explore{
+height: 551px;
+}
+.explore-container{
+  height: 551px;
+}
+.Picture-explore{
+  max-width: 420px;
+  width: 100%;
+  height: 40px;
+  padding: 40px 0 0 20px;
+}
+.explore-title{
+  font-size: 28px;
+  line-height: 40px;
+}
+.picture{
+  width: 380px;
+  height: 368px;
+}
+.Video-journey{
+  padding: 40px 0 20px 20px ;
+}
+.Video-journey-title{
+  font-size: 28px;
+  line-height: 40px;
+}
+.video-block{
+  max-width: 380px;
+}
+.video-block video{
+  max-width: 380px;  
+  height: 172px;   
+}
+.controls{
+  padding:0 20px;
+  margin: 0 auto;
+  max-width:380px;
+  height: 50px;
+  gap: 30px;
+}
+.controls img{
+  width: 18px;
+  height: 18px;
+}
+.slider-video{
+  max-width: 380px;
+}
+.slider-video iframe{
+  width: 180px;
+  height: 101px;
+}
+.Carousel-video{
+  margin: 0 0 40px 0;
+  width: 174px;
+  height: 8px;
+}
+.dots-video1, .dots-video2, .dots-video3, .dots-video4,.dots-video5{
+  width: 8px;
+  height: 8px;
+}
 
 
 
