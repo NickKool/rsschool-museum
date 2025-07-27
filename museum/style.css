@@ -128,9 +128,6 @@ body{
 .burger-img{
   display: none;
 }
-.icon-header{
-  display: none;
-}
 .welcome{
   position: relative;
   height: 842px;
@@ -1545,6 +1542,9 @@ height: 1149px;
   gap: 250px;
 }
 }
+
+
+
 @media (max-width: 768px){
 .container {
   max-width: 768px;
@@ -1615,6 +1615,79 @@ height: 1149px;
   height: 1px;
   background-color: #666666;
 }
+.welcome{
+  height: 861px;
+}
+.welcome-text{
+  padding: 0 0 0 219px;
+  height: 120px;
+}
+.welcome-title{
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  width: 335px;
+  font-size: 40px; 
+  line-height: 60px;
+}
+.welcome-paragraph{
+  text-align: start;
+  margin-top: 25px;
+  font-size: 20px;
+  font-weight: 300;
+}
+.welcome-button{
+  display:none
+}
+.fon{
+  top: 215px;
+  right: 2.6%;
+  max-width: 728px;
+  height: 546px;
+  background-image: url("assets/img/welcome-slider/1.jpg");
+}
+.slider-pagination{
+  top: 791px;
+  right: 23.8%;
+  width: 401px;
+  height: 40px;
+}
+.welcome-slide-num{
+  margin: 0 ;
+}
+.Carousel-dots{
+  margin:0;
+}
+.arrows{
+  margin:0;
+}
+.Virtyal-tour-information{ 
+  padding: 40px 20px;
+}
+.virtual-title{
+  font-size: 40px;
+  line-height: 60px; 
+}
+.cards{
+  margin: 63px 0 0 56px;
+  gap:56px;
+}
+.cards a{
+  width: 280px;
+  height: 301px;
+}
+.cards img{
+  width: 280px;
+  height: 180px;
+}
+.cards-title{
+  font-size: 22px;
+}
+.cards-text{
+  font-size: 18px;
+}
+
+
 
 
 
