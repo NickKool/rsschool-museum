@@ -1622,7 +1622,6 @@ height: 1270px;
 }
 .welcome-text{
   padding: 0 0 0 219px;
-  height: 120px;
 }
 .welcome-title{
   text-align: center;
@@ -1917,7 +1916,7 @@ height: 908px;
   .burger-img img{
   width: 95px;
   height: 95px;
-  object-fit: contain;
+  object-fit: cover;
   }
   .burger-img::after{ 
   content: "";
@@ -1928,8 +1927,77 @@ height: 908px;
   height: 1px;
   background-color: #666666;
 }
-
-
+.welcome{
+  height: 544px;
+}
+.welcome-text{
+  padding: 5px 0 0 0;
+}
+.welcome-title{
+  padding-left: 86px;
+  text-align: center;
+  width: 260px;
+  font-size: 28px; 
+  line-height: 40px;
+}
+.welcome-paragraph{
+  padding-left: 72px;
+  font-size: 16px;
+}
+.fon{
+  top: 179px;
+  right: 4.7%;
+  max-width: 380px;
+  height: 285px;
+}
+.slider-pagination{
+  top: 484px;
+  right: 28.6%;
+  width: 230px;
+  height: 40px;
+}
+.start{
+  font-size: 16px;
+}
+.welcome-slide-num span{
+   margin: 0 5px;
+}
+.finish{
+  font-size: 16px;
+}
+.Carousel-dots{
+  flex-wrap: wrap;
+  align-content: center;
+  padding-inline-start: 25px;
+  gap: 10px;
+  width: 75px;
+}
+.dots1, .dots2, .dots3, .dots4, .dots5 {
+  width: 7px;
+  height: 7px;
+}
+.arrows{
+  padding-left: 35px;
+  width: 55px;
+}
+.virtual-title{
+  font-size: 28px;
+  line-height: 40px; 
+}
+.cards{
+  margin: 63px 0 0 50px;
+  gap:40px;
+}
+.cards a{
+  width: 280px;
+  height: 295px;
+}
+.cards-title{
+  font-size: 18px;
+}
+.cards-text{
+  font-size: 16px;
+}
 
 
 
