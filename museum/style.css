@@ -1559,13 +1559,13 @@ height: 1270px;
 }
 .block-logo{
   padding: 35px 0 34px 20px; 
- }
+}
  .burger{
     display: block;
-  }
+}
   .burger.open .open-icon {
     display: none;
-  }
+}
   .burger.open .close-icon{
     display: inline;
   }
@@ -1855,13 +1855,80 @@ height: 908px;
 .under-line{
   gap: 125px;
 }
+}
 
 
-
-
-
-
+@media (max-width: 420px){
+.container {
+  max-width: 420px;
+}
+.header{
+ height: 90px;
+}
+.block-logo{
+  margin: 0;
+  padding: 35px 0 35px 20px; 
+}
+.logo img{
+  width: 29px;
+  height: 16px;
+  transition: filter 0.3s;
+}
+.logo-title{
+   font-size: 16px;
+}
+.block-menu{
+  padding: 0;
+}
+.burger{
+    display: block;
+    padding: 22px 20px 36px 0;
+}
+  .burger.open .open-icon {
+    display: none;
+}
+  .burger.open .close-icon{
+    display: inline;
   }
+  .nav {
+    display: none;
+    left: -100%; 
+  }
+  .nav.open {
+    position: absolute;
+    top:calc(100% - 1px);
+    display: flex;
+    margin: 0;
+    padding: 0;
+    left: 0;
+    z-index: 10;
+    transition:0.3s;
+    overflow-x: hidden;
+  }
+  .menu{
+    width: 420px;
+    height: 544px;
+  }
+  .burger-img{
+  position: relative;
+  width: 310px;
+  gap: 12px;
+  }
+  .burger-img img{
+  width: 95px;
+  height: 95px;
+  object-fit: contain;
+  }
+  .burger-img::after{ 
+  content: "";
+  position: absolute;
+  bottom: -35px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background-color: #666666;
+}
+
 
 
 
@@ -1874,6 +1941,18 @@ height: 908px;
 
 
 }
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
