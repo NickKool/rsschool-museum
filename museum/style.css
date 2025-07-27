@@ -1798,6 +1798,38 @@ height: 908px;
   width: 444px;
   height: 340px;
 }
+.big-fon{
+  background-position: 57% center;
+}
+.Contacts-information{
+  padding: 40px 20px;
+}
+.Contacts-title{
+  font-size: 40px;
+  line-height: 60px; 
+}
+.main-main-Contacts{
+  flex-wrap: wrap;
+}
+.main-Contacts{
+  margin-top: 63px;
+}
+.main-Contacts h4{
+  font-size: 20px;
+}
+.first{
+  padding-top: 40px;
+  font-size: 18px;
+}
+.rest{
+  padding-top: 15px;
+  font-size: 18px;
+}
+.map{
+  padding-top: 40px;
+  width: 728px;
+  height: 476px;
+}
 
 
 
