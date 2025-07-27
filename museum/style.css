@@ -1527,9 +1527,6 @@ height: 1270px;
 .footer-menu{
   height: 368px;
 }
-.footer-information{
-  max-width: 1024px;
-}
 .block-logo-footer{
   margin: 60px 45px 0 20px;
 }
@@ -1830,7 +1827,34 @@ height: 908px;
   width: 728px;
   height: 476px;
 }
-
+.footer-menu{
+  height: 411px;
+}
+.main-footer-information{
+  flex-wrap: wrap;
+}
+.block-logo-footer{
+  margin: 40px 00 0 20px;
+}
+.footer-block-menu{
+  margin-top: 26px;
+}
+.main-footer{
+  margin-left: 60px;
+  width: 393px;
+  height: 121px;
+  gap: 140px;
+}
+.menu-list a{
+  font-size: 18px;
+}
+.icon{
+  margin-top: 50px;
+  margin-right: 110px;
+}
+.under-line{
+  gap: 125px;
+}
 
 
 
