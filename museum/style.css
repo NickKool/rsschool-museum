@@ -1194,6 +1194,9 @@ flex-shrink: 0;
 .under-line a:hover{
   color:#9D8665;
 }
+.rs-nickname{
+  display: block;
+}
 
 @media (max-width: 1024px) {
   .container {
@@ -1942,6 +1945,7 @@ height: 908px;
 }
 .welcome-paragraph{
   padding-left: 72px;
+  width: 280px;
   font-size: 16px;
 }
 .fon{
@@ -2059,9 +2063,117 @@ height: 551px;
   width: 8px;
   height: 8px;
 }
-
-
-
+.Art-Gallery{
+  padding: 40px 20px 0 20px ;
+  height: 757px;
+}
+.Art-Gallery-title{
+  font-size: 28px;
+  line-height: 40px;
+}
+.block-BUY-TICKETS{
+  height: 735px;
+}
+.BUY-TICKETS-information{
+  padding: 40px 20px;
+}
+.BUY-TICKETS-title{
+  font-size: 28px;
+  line-height: 40px; 
+}
+.main-tickets{
+   margin-top: 63px;
+   height: 441px;
+   flex-wrap: wrap;
+}
+.BUY-TICKETS-information img{
+  width: 380px;
+  height: 160px;
+  object-fit: cover;
+}
+.Amount{
+  padding-top: 40px;
+  padding-left: 102px;
+  padding-right: 0;
+}
+.Amount h4{
+  padding-left: 59px;
+  font-size: 16px;
+}
+.young{
+  font-size: 16px;
+}
+.old{
+  font-size: 16px;
+}
+.price{
+  padding-left: 47px;
+  font-size: 16px;
+}
+.button-buy-ticket{
+  margin-top: 40px;
+  font-size: 16px;
+}
+.big-fon{
+  background-position: 54% center;
+}
+.Contacts-title{
+  font-size: 28px;
+  line-height: 40px; 
+}
+.main-Contacts h4{
+  font-size: 16px;
+}
+.first{
+  font-size: 16px;
+}
+.rest{
+  padding-top: 15px;
+  font-size: 16px;
+}
+.map{
+  padding-top: 40px;
+  width: 380px;
+  height: 248px;
+}
+.footer-menu{
+  height: 460px;
+}
+.block-logo-footer{
+  margin: 40px 00 0 20px;
+}
+.footer-block-menu{
+  margin-top: 40px;
+}
+.main-footer{
+  margin-left: 30px;
+  width: 380px;
+  height: 68px;
+  gap: 95px;
+}
+.menu-list a{
+  font-size: 16px;
+}
+.icon{
+  margin-top: 89px;
+  gap:5px;
+}
+.fotter-dividing-line{
+  margin-top: 40px; 
+}
+.rs-nickname{
+  display: none;
+}
+.under-line{
+  margin: 40px auto 40px;
+  gap: 150px;
+}
+.under-line p{
+  font-size: 16px;
+}
+.under-line a{
+  font-size: 16px;
+}
 
 }
 
