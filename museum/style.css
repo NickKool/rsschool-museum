@@ -1000,8 +1000,6 @@ padding-top: 50px;
   background-color: #FFF;
 }
 .Contacts-information{
-  max-width: 1920px;
-  height: auto;
   padding: 75px 240px;
   margin: 0 auto;
   box-sizing: border-box;
@@ -1027,7 +1025,7 @@ padding-top: 50px;
    display: flex;
    flex-direction: column;
    flex-shrink: 0;
-   margin-top: 75px;
+   margin-top: 103px;
 }
 .main-Contacts h4{
   margin: 0;
@@ -1042,7 +1040,7 @@ padding-top: 50px;
 }
 .first{
   margin: 0;
-  padding: 50px 0 0 0;
+  padding-top: 50px;
   color: #000;
   font-family: Roboto;
   font-size: 22px;
@@ -1052,17 +1050,17 @@ padding-top: 50px;
 }
 .rest{
   margin: 0;
-  padding: 25px 0 0 0;
+  padding-top: 25px;
   color: #000;
   font-family: Roboto;
-  font-size: 22px;
+  
   font-style: normal;
   font-weight: 300;
   line-height: normal;  
 }
 .map{
   margin: 0;
-  padding: 75px 0 0 0;
+  padding-top: 103px;
   width: 960px;
   height: 620px;
 }
@@ -1100,8 +1098,6 @@ padding-top: 50px;
   align-items: flex-start;
   flex-direction: column;
   margin-top: 55px;
-  margin-left: 580 px;
-  
 }
 .main-footer{
   display: flex;
@@ -1158,11 +1154,11 @@ flex-shrink: 0;
 }
 .under-line{
   display: flex;               
-  justify-content: center;  
-  align-items: flex-start;   
-  gap: 488px; 
-  max-width: 1440px; 
-  margin: 50px auto 0;  
+  justify-content: center; 
+  align-items: center;   
+  margin: 50px auto 0; 
+  gap: 488px;  
+ 
 }
 .under-line p{
   margin: 0;
@@ -1494,6 +1490,56 @@ height: 1149px;
 }
 .button-buy-ticket{
   margin-top: 80px;
+}
+.Contacts-information{
+  padding: 60px 20px;
+}
+.Contacts-title{
+  font-size: 50px;
+  line-height: 75px; 
+}
+.main-Contacts{
+  margin-top: 83px;
+}
+.main-Contacts h4{
+  font-size: 24px;
+}
+.first{
+  padding-top: 35px;
+  font-size: 20px;
+}
+.rest{
+  padding-top: 15px;
+  font-size: 20px;
+}
+.map{
+  padding-top: 83px;
+  width: 694px;
+  height: 454px;
+}
+.footer-menu{
+  height: 368px;
+}
+.footer-information{
+  max-width: 1024px;
+}
+.block-logo-footer{
+  margin: 60px 45px 0 20px;
+}
+.footer-block-menu{
+  margin-top: 50px;
+}
+.main-footer{
+  gap: 100px; 
+}
+.icon{
+  margin-top: 145px;
+  margin-right: 20px;
+}
+.under-line{
+  gap: 260px;
+  padding-right: 20px;
+  padding-left: 20px;
 }
 
 
