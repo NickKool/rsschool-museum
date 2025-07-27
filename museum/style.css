@@ -992,8 +992,8 @@ padding-top: 50px;
   height: 400px;
   background-image: url('assets/img/parallax.jpg');
   background-size: cover; 
+  background-position: 60% center;
   background-attachment: fixed;
-  background-position: center center;
 }
 .block-Contacts{
   width: 100%;
