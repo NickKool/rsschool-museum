@@ -105,7 +105,6 @@ body{
 .menu-list a:hover{
   filter: brightness(0) saturate(100%) invert(63%) sepia(10%) saturate(1159%) hue-rotate(356deg) brightness(84%) contrast(88%);
   color:#9d8665
-  
 }
 .menu-list a:active{
   color:#7E6C51;
@@ -124,6 +123,12 @@ body{
   filter: brightness(0) saturate(100%) invert(63%) sepia(10%) saturate(1159%) hue-rotate(356deg) brightness(84%) contrast(88%);
 }
 .close-icon{
+  display: none;
+}
+.burger-img{
+  display: none;
+}
+.icon-header{
   display: none;
 }
 .welcome{
@@ -1577,6 +1582,48 @@ height: 1149px;
     transition:0.3s;
     overflow-x: hidden;
   }
+  .menu{
+    display: flex;
+    flex-direction: column;
+    width: 768px;
+    height: 861px;
+    justify-content: flex-start;
+    align-items: flex-start;
+    margin: 0;
+    padding-top: 35px;
+    padding-left: 55px;
+    gap: 25px;
+    flex-shrink: 0;
+    transition: 0.3s;
+    background-color: #030303;  
+    box-sizing: border-box;
+  }
+  .burger-img{
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 35px;
+  width: 658px;
+  gap: 20px;
+  }
+  .burger-img::after{ 
+  content: "";
+  position: absolute;
+  bottom: -35px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background-color: #666666;
+}
+
+
+
+
+
+
+
+  }
+
 
 
 
