@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- Сделал только карту -->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -9,6 +10,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Forum&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <link rel="icon" href="assets/favicon.ico">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 </head>
 <body>
     <header class="header container">
@@ -275,9 +277,7 @@
                         <p class="rest">phone: +33(0) 1 40 20 50 50</p>
                         <p class="rest">mail: info@louvre.fr</p>
                      </div>
-                     <div class="map">
-                        <img src="assets/img/map.jpg" alt="map">
-                     </div>
+                     <div class="map" id="mapon" > </div>
                 </div>
                </div>
             </div>
@@ -349,6 +349,29 @@
     </footer>   
 
 <script src="js/welcome.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+  const map = L.map('mapon').setView([48.86091,2.3364], 16);
+
+L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+  attribution: '&copy; OpenStreetMap contributors &copy; CARTO'
+}).addTo(map);
+
+const blackIcon = new L.Icon({
+  iconUrl: 'https://raw.githubusercontent.com/pointhi/leaflet-color-markers/master/img/marker-icon-black.png',
+  shadowUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-shadow.png',
+  iconSize: [25, 41],      
+  iconAnchor: [12, 41],    
+  shadowSize: [41, 41]
+});
+
+  L.marker([48.86091,2.3364], {icon: blackIcon}).addTo(map)
+  L.marker([ 48.8602, 2.3333], {icon: blackIcon}).addTo(map);
+  L.marker([ 48.8607, 2.3397], {icon: blackIcon}).addTo(map);
+  L.marker([48.8619, 2.3330], {icon: blackIcon}).addTo(map);
+  L.marker([48.8625, 2.3365], {icon: blackIcon}).addTo(map);
+
+</script>
 
 </body>
 </html>
