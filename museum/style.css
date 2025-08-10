@@ -1066,7 +1066,7 @@ padding-top: 50px;
 }
 .map{
   margin: 0;
-  padding-top: 103px;
+  margin-top: 103px;
   width: 960px;
   height: 620px;
 }
@@ -1523,7 +1523,7 @@ height: 1270px;
   font-size: 20px;
 }
 .map{
-  padding-top: 83px;
+  margin-top: 83px;
   width: 694px;
   height: 454px;
 }
@@ -1825,7 +1825,7 @@ height: 908px;
   font-size: 18px;
 }
 .map{
-  padding-top: 40px;
+  margin-top: 40px;
   width: 728px;
   height: 476px;
 }
@@ -2132,7 +2132,7 @@ height: 551px;
   font-size: 16px;
 }
 .map{
-  padding-top: 40px;
+  margin-top: 40px;
   width: 380px;
   height: 248px;
 }
