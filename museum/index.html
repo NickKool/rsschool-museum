@@ -9,6 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Forum&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <link rel="icon" href="assets/favicon.ico">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-o9N1jE+85UeJ9pm4h2FrZZ6bbhQ8P2z/GrT9tXLF/jk=" crossorigin="">
 </head>
 <body>
     <header class="header container">
@@ -275,7 +276,7 @@
                         <p class="rest">phone: +33(0) 1 40 20 50 50</p>
                         <p class="rest">mail: info@louvre.fr</p>
                      </div>
-                     <div class="map">
+                     <div class="map" id="map">
                         <img src="assets/img/map.jpg" alt="map">
                      </div>
                 </div>
@@ -349,6 +350,8 @@
     </footer>   
 
 <script src="js/welcome.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
 
 </body>
 </html>
