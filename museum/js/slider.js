@@ -1,4 +1,3 @@
-// массив картинок
 const slides = [
   "assets/img/welcome-slider/1.jpg",
   "assets/img/welcome-slider/2.jpg",
@@ -16,10 +15,8 @@ const dots = document.querySelectorAll(".Carousel-dots li");
 const prevBtn = document.querySelector(".arrows img:first-child");
 const nextBtn = document.querySelector(".right");
 
-// установить общее количество слайдов
 finishNum.textContent = String(slides.length).padStart(2, "0");
 
-// функция показа слайда
 function showSlide(index) {
   currentIndex = (index + slides.length) % slides.length;
 
@@ -33,47 +30,11 @@ function showSlide(index) {
   });
 }
 
-// обработка стрелок
 prevBtn.addEventListener("click", () => showSlide(currentIndex - 1));
 nextBtn.addEventListener("click", () => showSlide(currentIndex + 1));
 
-// обработка клика по точкам
 dots.forEach((dot, i) => {
   dot.addEventListener("click", () => showSlide(i));
 });
 
-// === свайпы мышкой и пальцем ===
-let startX = 0;
-let isDown = false;
-
-// для мыши
-fon.addEventListener("mousedown", (e) => {
-  isDown = true;
-  startX = e.clientX;
-});
-fon.addEventListener("mouseup", (e) => {
-  if (!isDown) return;
-  isDown = false;
-  let diff = e.clientX - startX;
-  if (diff > 50) {
-    showSlide(currentIndex - 1); // свайп вправо
-  } else if (diff < -50) {
-    showSlide(currentIndex + 1); // свайп влево
-  }
-});
-
-// для тач-устройств
-fon.addEventListener("touchstart", (e) => {
-  startX = e.touches[0].clientX;
-});
-fon.addEventListener("touchend", (e) => {
-  let diff = e.changedTouches[0].clientX - startX;
-  if (diff > 50) {
-    showSlide(currentIndex - 1);
-  } else if (diff < -50) {
-    showSlide(currentIndex + 1);
-  }
-});
-
-// показать первый слайд
 showSlide(currentIndex);
